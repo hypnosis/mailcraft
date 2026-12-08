@@ -1676,6 +1676,7 @@ dependencies = [
  "mailcraft-mime",
  "mailcraft-mime-model",
  "mailcraft-model",
+ "mailcraft-names",
  "mailcraft-proto",
  "mailcraft-time",
  "quick-xml",
